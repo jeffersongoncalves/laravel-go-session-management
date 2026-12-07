@@ -2,6 +2,10 @@
 
 # Laravel Go Session Management
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-session-management?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-session-management/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-session-management/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-session-management/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-session-management?style=flat-square)](LICENSE.md)
+
 Manage the `database` session driver's sessions in [Laravel for Go](https://go.laravel.com): list a user's active sessions (device, IP, last activity), revoke one, revoke all of a user's other sessions, and prune expired ones (`session:prune`, scheduled daily).
 
 Go port of [jeffersongoncalves/laravel-session-management](https://github.com/jeffersongoncalves/laravel-session-management).
